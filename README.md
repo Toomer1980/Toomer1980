@@ -8,16 +8,16 @@
 
 ## Verified Public Architecture Hub
 
-Every repository below is deduplicated by SHA-256 content hash, pre-commit secret-scrubbed, AST compile-verified, and continuously audited by automated GitHub Actions CI (`889` unique verified source files as of `2026-12-18 09:01:51 EST`).
+Every repository below is deduplicated by SHA-256 content hash, pre-commit secret-scrubbed, AST compile-verified, and continuously audited by automated GitHub Actions CI (`950` unique verified source files as of `2026-12-20 02:02:20 EST`).
 
 | Repository | Domain Focus | Verified Files | CI Status |
 | :--- | :--- | :---: | :---: |
-| [**`monday_project`**](https://github.com/Toomer1980/monday_project) | M.O.N.D.A.Y. & SovereignCore OS | `662` | [![CI](https://github.com/Toomer1980/monday_project/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/monday_project/actions/workflows/ci.yml) |
-| [**`erebus-telemetry`**](https://github.com/Toomer1980/erebus-telemetry) | Erebus Signal Telemetry & Observability | `12` | [![CI](https://github.com/Toomer1980/erebus-telemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/erebus-telemetry/actions/workflows/ci.yml) |
-| [**`sovereigncore-swarm`**](https://github.com/Toomer1980/sovereigncore-swarm) | SovereignCore Autonomous UCB1 Learning Swarm | `11` | [![CI](https://github.com/Toomer1980/sovereigncore-swarm/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/sovereigncore-swarm/actions/workflows/ci.yml) |
-| [**`aigis-quant-engine`**](https://github.com/Toomer1980/aigis-quant-engine) | A.I.G.I.S. Quantitative Arbitrage & Treasury Ledger | `17` | [![CI](https://github.com/Toomer1980/aigis-quant-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/aigis-quant-engine/actions/workflows/ci.yml) |
-| [**`sovereigncore-commerce`**](https://github.com/Toomer1980/sovereigncore-commerce) | SovereignCore 4D/5D Commerce, B2B CRM & Media Engine | `145` | [![CI](https://github.com/Toomer1980/sovereigncore-commerce/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/sovereigncore-commerce/actions/workflows/ci.yml) |
-| [**`sovereigncore-qa-vault`**](https://github.com/Toomer1980/sovereigncore-qa-vault) | SovereignCore QA Automation, DR Vault & Watchdog Suite | `42` | [![CI](https://github.com/Toomer1980/sovereigncore-qa-vault/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/sovereigncore-qa-vault/actions/workflows/ci.yml) |
+| [**`monday_project`**](https://github.com/Toomer1980/monday_project) | M.O.N.D.A.Y. & SovereignCore OS | `703` | [![CI](https://github.com/Toomer1980/monday_project/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/monday_project/actions/workflows/ci.yml) |
+| [**`erebus-telemetry`**](https://github.com/Toomer1980/erebus-telemetry) | Erebus Signal Telemetry & Observability | `14` | [![CI](https://github.com/Toomer1980/erebus-telemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/erebus-telemetry/actions/workflows/ci.yml) |
+| [**`sovereigncore-swarm`**](https://github.com/Toomer1980/sovereigncore-swarm) | SovereignCore Autonomous UCB1 Learning Swarm | `14` | [![CI](https://github.com/Toomer1980/sovereigncore-swarm/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/sovereigncore-swarm/actions/workflows/ci.yml) |
+| [**`aigis-quant-engine`**](https://github.com/Toomer1980/aigis-quant-engine) | A.I.G.I.S. Quantitative Arbitrage & Treasury Ledger | `19` | [![CI](https://github.com/Toomer1980/aigis-quant-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/aigis-quant-engine/actions/workflows/ci.yml) |
+| [**`sovereigncore-commerce`**](https://github.com/Toomer1980/sovereigncore-commerce) | SovereignCore 4D/5D Commerce, B2B CRM & Media Engine | `150` | [![CI](https://github.com/Toomer1980/sovereigncore-commerce/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/sovereigncore-commerce/actions/workflows/ci.yml) |
+| [**`sovereigncore-qa-vault`**](https://github.com/Toomer1980/sovereigncore-qa-vault) | SovereignCore QA Automation, DR Vault & Watchdog Suite | `50` | [![CI](https://github.com/Toomer1980/sovereigncore-qa-vault/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/sovereigncore-qa-vault/actions/workflows/ci.yml) |
 
 ## Core Engineering & Operational Capabilities
 
