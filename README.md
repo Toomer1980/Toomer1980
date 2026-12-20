@@ -8,11 +8,11 @@
 
 ## Verified Public Architecture Hub
 
-Every repository below is deduplicated by SHA-256 content hash, pre-commit secret-scrubbed, AST compile-verified, and continuously audited by automated GitHub Actions CI (`950` unique verified source files as of `2026-12-20 02:02:20 EST`).
+Every repository below is deduplicated by SHA-256 content hash, pre-commit secret-scrubbed, AST compile-verified, and continuously audited by automated GitHub Actions CI (`964` unique verified source files as of `2026-12-20 09:00:24 EST`).
 
 | Repository | Domain Focus | Verified Files | CI Status |
 | :--- | :--- | :---: | :---: |
-| [**`monday_project`**](https://github.com/Toomer1980/monday_project) | M.O.N.D.A.Y. & SovereignCore OS | `703` | [![CI](https://github.com/Toomer1980/monday_project/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/monday_project/actions/workflows/ci.yml) |
+| [**`monday_project`**](https://github.com/Toomer1980/monday_project) | M.O.N.D.A.Y. & SovereignCore OS | `717` | [![CI](https://github.com/Toomer1980/monday_project/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/monday_project/actions/workflows/ci.yml) |
 | [**`erebus-telemetry`**](https://github.com/Toomer1980/erebus-telemetry) | Erebus Signal Telemetry & Observability | `14` | [![CI](https://github.com/Toomer1980/erebus-telemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/erebus-telemetry/actions/workflows/ci.yml) |
 | [**`sovereigncore-swarm`**](https://github.com/Toomer1980/sovereigncore-swarm) | SovereignCore Autonomous UCB1 Learning Swarm | `14` | [![CI](https://github.com/Toomer1980/sovereigncore-swarm/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/sovereigncore-swarm/actions/workflows/ci.yml) |
 | [**`aigis-quant-engine`**](https://github.com/Toomer1980/aigis-quant-engine) | A.I.G.I.S. Quantitative Arbitrage & Treasury Ledger | `19` | [![CI](https://github.com/Toomer1980/aigis-quant-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Toomer1980/aigis-quant-engine/actions/workflows/ci.yml) |
